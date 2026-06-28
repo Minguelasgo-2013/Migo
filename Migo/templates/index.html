@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐶 Migo - Tu IA personal</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>🐶 Migo</h1>
+            <p id="estado-info">Cargando estado...</p>
+        </header>
+
+        <!-- 🔔 AVISO DE PRIVACIDAD -->
+        <div id="aviso-privacidad" style="background: #1f2937; border-left: 4px solid #f0883e; padding: 0.8rem 1.2rem; margin: 0.5rem 1rem; border-radius: 8px; font-size: 0.85rem; color: #e6edf3;">
+            ⚠️ <strong>Importante:</strong> Los chats pueden perderse si el servidor se reinicia.
+            Estamos trabajando para solucionarlo. Disculpa las molestias.
+            <button onclick="document.getElementById('aviso-privacidad').style.display='none'" style="margin-left: 1rem; background: transparent; border: 1px solid #8b949e; color: #e6edf3; padding: 0.2rem 0.8rem; border-radius: 4px; cursor: pointer;">Entendido</button>
+        </div>
+
+        <main>
+            <div id="chat-container">
+                <div id="mensajes"></div>
+                <div id="input-area">
+                    <input type="text" id="mensaje-input" placeholder="Habla con Migo...">
+                    <button id="enviar-btn">Enviar</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Migo usa inteligencia artificial para conversar contigo.</p>
+        </footer>
+    </div>
+
+    <script src="/static/js/script.js"></script>
+</body>
+</html>

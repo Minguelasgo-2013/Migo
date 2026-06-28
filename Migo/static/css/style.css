@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: #0d1117;
+    color: #e6edf3;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#app {
+    max-width: 700px;
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    background: #161b22;
+    border-radius: 16px;
+    border: 1px solid #2d333b;
+    overflow: hidden;
+}
+header {
+    padding: 1rem 1.5rem;
+    background: #1c2128;
+    border-bottom: 1px solid #2d333b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header h1 {
+    font-size: 1.4rem;
+    color: #f0f6fc;
+}
+header p {
+    font-size: 0.8rem;
+    color: #8b949e;
+}
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+#mensajes {
+    flex: 1;
+    padding: 1rem;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.mensaje {
+    padding: 0.6rem 1rem;
+    border-radius: 12px;
+    max-width: 80%;
+    line-height: 1.5;
+}
+.mensaje.usuario {
+    background: #2d333b;
+    align-self: flex-end;
+}
+.mensaje.migo {
+    background: #1f2937;
+    align-self: flex-start;
+    border-left: 3px solid #58a6ff;
+}
+#input-area {
+    display: flex;
+    gap: 0.5rem;
+    padding: 0.8rem 1rem;
+    border-top: 1px solid #2d333b;
+    background: #1c2128;
+}
+#input-area input {
+    flex: 1;
+    padding: 0.6rem 1rem;
+    border: none;
+    border-radius: 8px;
+    background: #0d1117;
+    color: #e6edf3;
+    font-size: 0.95rem;
+}
+#input-area input:focus {
+    outline: 1px solid #58a6ff;
+}
+#input-area button {
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 8px;
+    background: #58a6ff;
+    color: #0d1117;
+    font-weight: 600;
+    cursor: pointer;
+}
+#input-area button:hover {
+    background: #79c0ff;
+}
+footer {
+    padding: 0.5rem 1.5rem;
+    background: #1c2128;
+    border-top: 1px solid #2d333b;
+    font-size: 0.75rem;
+    color: #8b949e;
+    text-align: center;
+}
